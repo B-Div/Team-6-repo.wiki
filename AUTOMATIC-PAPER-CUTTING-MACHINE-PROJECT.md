@@ -42,7 +42,7 @@
 |6.| It should black in color|
 
 # PROBLEM DEFNITION VERSION 1.1
-The machine should crush papers into small pieces which runs automatic and works using both electricity and battery which is black in color and has a storage OF crushes papers.
+Design "AUTOMATIC PAPER CUTTING MACHINE" should crush papers into small pieces which runs automatic and works using both electricity and battery which is black in color and has a storage OF crushes papers.
 
 # 1.4 IDENTIFYING CONSTRAINTS:
                                 TABLE 4. Constraints of client
