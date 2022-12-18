@@ -42,8 +42,7 @@
 |6.| It should black in color|
 
 # PROBLEM DEFNITION VERSION 1.1
-Design "AUTOMATIC PAPER CUTTING MACHINE" should crush papers into small pieces which runs automatic and works using both electricity and battery which is black in color and has a storage OF crushes papers.
-
+Design an automatic paper cutting machines Which should be portable,Works using both electricity and battery and should consist a storage for crushed papers
 # 1.4 IDENTIFYING CONSTRAINTS:
                                 TABLE 4. Constraints of client
 
@@ -51,13 +50,12 @@ Design "AUTOMATIC PAPER CUTTING MACHINE" should crush papers into small pieces w
 |-----|-----------|
 |1.|It should be 2 cubic feet|
 |2.|It should not exceed 3kgs|
-|3.|Not more than 3500|
+|3.|Not more than RS 3500/-|
 |4.|It should work 3 hrs continuously|
 |5.|It should be delivered within 15-20 days|
 
 # PROBLEM DEFINITION VERSION 1.2
-The machine should crush papers into small pieces which runs automatic and works using both electricity and battery which is black in color and has a storage OF crushes papers. It should be 2 cubic feet and should not exceed 3kgs.Costs of rupees 3500 and works continuously for 3 hrs per day and should be delivered within 15-20 days.
-
+Design an automatic paper cutting machines Which should be portable, Works using both electricity and battery and should consist a storage for crushed papers .The machine should a size of 2 cubic feet and of weight of 3 kgs. It should work continuously hrs, the machine should not cost RS 3500 And should be delivered within 15-20 days.
 # 1.5 IDENTIFYING CLIENTS FUNCTIONS:
 
                                   TABLE 5 Functions of clients
@@ -69,4 +67,4 @@ The machine should crush papers into small pieces which runs automatic and works
 
 # PROBLEM DEFINITION VERSION 1.3
 
-The machine should crush papers into small pieces which runs automatic and works using both electricity and battery which is black in color and has a storage OF crushes papers. It should be 2 cubic feet and should not exceed 3kgs.Costs of rupees 3500 and works continuously for 3 hrs per day and should be delivered within 15-20 days. The machine must crush 3 pages at a time in which should have a indicator for indicating us that the the paper is crushed completely and for completely filling the storage of machine .
+Design an automatic paper cutting machines Which should be portable, Works using both electricity and battery and should consist a storage for crushed papers .The machine should a size of 2 cubic feet and of weight of 3 kgs. It should work continuously hrs, the machine should not cost RS 3500 And should be delivered within 15-20 days.The machine should crush 3 pages at a time, and should indicate the user wheather the machine is On or Off.And also after the storage is filled .
