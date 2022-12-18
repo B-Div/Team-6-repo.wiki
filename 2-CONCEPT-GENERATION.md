@@ -2,6 +2,9 @@
 |ACTIVITY 1|
 |----------|
 
+| 2.1 Establishment Of Function Tree|
+|-----------------------------------|
+
 |TEAM 06|Functions From user Perspective |Perspective|
 |-------|--------------------------------|-----------|
 |1.|Paper Cutting Machine |Sence the paper|
