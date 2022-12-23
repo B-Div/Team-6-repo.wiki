@@ -8,7 +8,7 @@
 |1.|What kind of Machine do you require?|We need paper cutting machine| Objective|
 |2.|wheather the machine should be semi automatic or automatic ?|Automatic| Objective|
 |3.|What is the size of machine do you expecting?|It must be 2 cubic feet| Constraints|
-|4.|What is your budget?|Not more than 3500|constraints|
+|4.|What is your budget?|Not more than 3500/-|constraints|
 |5.|how many paper should be crushed at a time or minute|3 paper| Function|
 |6.|wheather machine should be fixed or portable |It should be portable| Objective|
 |7.|Do u require storage of crushed paper?|Yes| Objective|
