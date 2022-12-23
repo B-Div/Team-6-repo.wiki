@@ -38,7 +38,7 @@
 |2.|It should work on both electricity and battery|
 |3.|It should crush papers into small pieces|
 |4.|It should be portable|
-|5.|Yesthe storage is required|
+|5.|Yes the storage is required|
 |6.| It should black in color|
 
 # PROBLEM DEFNITION VERSION 1.1
