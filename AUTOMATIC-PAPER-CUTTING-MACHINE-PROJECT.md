@@ -26,7 +26,7 @@
 |SL.NO| OBSERVATION FROM SURVEYS|REQUIREMENTS|
 |-----|-------------------------|------------|
 |1.|Weight of machine |It should not exceed 3 kgs and easy to transport |
-|2.|cost of machine |It should not exceed 3500|
+|2.|cost of machine |It should not exceed 3500/-|
 |3.| Materials should be used| Material should be are of better quality and Affordable|
 |4.|Size of machine | 2cubic feet|
 
