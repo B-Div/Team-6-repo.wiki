@@ -55,7 +55,7 @@ Design an automatic paper cutting machines Which should be portable,Works using 
 |5.|It should be delivered within 15-20 days|
 
 # PROBLEM DEFINITION VERSION 1.2
-Design an automatic paper cutting machines Which should be portable, Works using both electricity and battery and should consist a storage for crushed papers .The machine should a size of 2 cubic feet and of weight of 3 kgs. It should work continuously hrs, the machine should not cost RS 3500 And should be delivered within 15-20 days.
+Design an automatic paper cutting machines Which should be portable, Works using both electricity and battery and should consist a storage for crushed papers .The machine should a size of 2 cubic feet and of weight of 3 kgs. It should work continuously hrs, the machine should not cost RS 3500/- And should be delivered within 15-20 days.
 # 1.5 IDENTIFYING CLIENTS FUNCTIONS:
 
                                   TABLE 5 Functions of clients
@@ -67,4 +67,4 @@ Design an automatic paper cutting machines Which should be portable, Works using
 
 # PROBLEM DEFINITION VERSION 1.3
 
-Design an automatic paper cutting machines Which should be portable, Works using both electricity and battery and should consist a storage for crushed papers .The machine should a size of 2 cubic feet and of weight of 3 kgs. It should work continuously hrs, the machine should not cost RS 3500 And should be delivered within 15-20 days.The machine should crush 3 pages at a time, and should indicate the user wheather the machine is On or Off.And also after the storage is filled .
+Design an automatic paper cutting machines Which should be portable, Works using both electricity and battery and should consist a storage for crushed papers .The machine should a size of 2 cubic feet and of weight of 3 kgs. It should work continuously hrs, the machine should not cost RS 3500/- And should be delivered within 15-20 days.The machine should crush 3 pages at a time, and should indicate the user wheather the machine is On or Off.And also after the storage is filled .
