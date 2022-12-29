@@ -41,7 +41,7 @@
 |5.|Yes the storage is required|
 |6.| It should black in color|
 
-# PROBLEM DEFNITION VERSION 1.1
+# PROBLEM DEFINITION VERSION 1.1
 Design an automatic paper cutting machines Which should be portable,Works using both electricity and battery and should consist a storage for crushed papers.
 # 1.4 IDENTIFYING CONSTRAINTS:
                                 TABLE 4. Constraints of client.
