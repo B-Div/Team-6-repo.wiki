@@ -1,5 +1,5 @@
 # Automatic Paper Cutting Machine:
-## Need Statement:
+## Need Statement:"The KLE collage exam office wanted to have paper dumping machine for their confedential work.So they wish to have AUTOMATIC PAPER CUTTING MACHINE which crush the paper into small small pieces.
 
 ## 1.1 QUESTION AND ANSWERS:
                            TABLE 01. Question and Answers.
@@ -44,7 +44,7 @@
 # PROBLEM DEFNITION VERSION 1.1
 Design an automatic paper cutting machines Which should be portable,Works using both electricity and battery and should consist a storage for crushed papers.
 # 1.4 IDENTIFYING CONSTRAINTS:
-                                TABLE 4. Constraints of client
+                                TABLE 4. Constraints of client.
 
 |SL.NO|CONSTRAINTS|
 |-----|-----------|
