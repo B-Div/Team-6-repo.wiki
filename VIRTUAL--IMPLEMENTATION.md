@@ -9,6 +9,9 @@
 ## MODEL
 ![WhatsApp Image 2023-01-17 at 4 02 38 PM (3)](https://user-images.githubusercontent.com/120178577/212928177-03281bee-2fc1-4d7c-b35c-bc54c2030664.jpeg)
 
+## SPRINT 2
+### CIRCUIT SIMULATION
+
 
 
 
